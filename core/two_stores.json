@@ -1,0 +1,87 @@
+{
+  "capacities_and_times": {
+    "2": [
+      8,
+      16,
+      24,
+      32
+    ],
+    "3": [
+      8,
+      16,
+      24,
+      32,
+      48
+    ],
+    "4": [
+      8,
+      16,
+      32,
+      48,
+      64
+    ],
+    "6": [
+      8,
+      16,
+      32,
+      48,
+      64,
+      96
+    ],
+    "8": [
+      16,
+      32,
+      64,
+      96,
+      128,
+      192
+    ],
+    "12": [
+      16,
+      32,
+      64,
+      128,
+      192,
+      256,
+      384
+    ],
+    "16": [
+      32,
+      64,
+      128,
+      192,
+      256,
+      384,
+      512
+    ]
+  },
+  "epsilon": [
+    "0",
+    "1/64",
+    "1/32",
+    "1/16",
+    "1/8"
+  ],
+  "convention": "Abs(2*k-t)<=2*t*epsilon for k=A or k=B. All events require survival. Include deposits on already full stores as legal, including in B at store 2. Equality total stock = capacity survives. Both stores start full.",
+  "extra_events": [
+    "survival",
+    "survival_without_any_spills",
+    "A_at_epsilon0_without_any_spills",
+    "B_at_epsilon0_without_any_spills"
+  ],
+  "trials_per_capacity": {
+    "2": 2143289344,
+    "3": 761266176,
+    "4": 216006656,
+    "6": 25165824,
+    "8": 765460480,
+    "12": 1323302912,
+    "16": 81788928
+  },
+  "key_decimal": "7349621540893056719",
+  "stream": "capacity",
+  "first_trial": 0,
+  "budget": "1/100",
+  "max_shard_size": 16777216,
+  "parallel_processes": 5
+}
