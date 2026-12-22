@@ -36,6 +36,16 @@ python -m core.sample two_stores 2
 
 The number is the store capacity. The [one-store](core/one_store.json) and [two-store](core/two_stores.json) parameters specify the available capacities, random streams and observation times. Use `--batch 1` for the second batch. The default is batch zero.
 
+## Measure rejected deposits and revisions
+
+To reproduce the paired experiment for Theorem 6.5, choose a new output directory and run the following command with the same Python environment and C++17 compiler.
+
+```sh
+python -m core.paired paired-results
+```
+
+The [paired experiment](core/paired/README.md) records rejected packets and revision counts on the same histories. It also computes the cost of requiring a revision rate of one half from separate transition matrices. The main table is `paired-results/results/primary.csv`.
+
 ## Read and build the proofs
 
 | Mathematical result | Lean source |
