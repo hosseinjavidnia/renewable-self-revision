@@ -283,6 +283,7 @@ import RenewableSelfRevision.Sparse.Variational
 import RenewableSelfRevision.Sparse.Limit
 import RenewableSelfRevision.Sparse.Coercive
 import RenewableSelfRevision.Spill.Mean
+import RenewableSelfRevision.Paired.Means
 import RenewableSelfRevision.StrokeAudit
 import RenewableSelfRevision.Supply.Contact
 import RenewableSelfRevision.Supply.Posterior

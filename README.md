@@ -52,6 +52,7 @@ The [paired experiment](core/paired/README.md) records rejected packets and revi
 | --- | --- |
 | Inverse-square cost law under the stated routing and criticality conditions | [Routed inverse-square law](lean/RenewableSelfRevision/Routed/Law.lean#L46) |
 | Criterion for an additional cost from rejected deposits | [Physical spill test](lean/RenewableSelfRevision/Spill/Mean.lean#L273) |
+| Projected and observed revision shortfalls under rules A–E | [Paired experiment](lean/RenewableSelfRevision/Paired/Means.lean) |
 | Fivefold limiting cost ratio for the two-store example | [Fivefold comparison](lean/RenewableSelfRevision/Triangle/Fivefold.lean#L78) |
 | When rebuilding restores readiness | [Restoration criterion](lean/RenewableSelfRevision/Chamber/Opening.lean#L69) |
 
