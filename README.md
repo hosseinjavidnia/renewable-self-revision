@@ -1,5 +1,4 @@
-# A Mathematical Theory of Self-Transformation
-## Survival and Renewable Self-Revision in Physical Systems
+# A Mathematical Theory of Self-Transformation: Survival and Renewable Self-Revision in Physical Systems 
 
 Hossein Javidnia · School of Computing, Dublin City University
 
